@@ -1,8 +1,8 @@
 class Isekur < Formula
   desc "IRC client with a terminal UI, webchat and E2E encryption"
   homepage "https://github.com/gcanosa/iSekur"
-  url "https://github.com/gcanosa/iSekur/archive/refs/tags/v0.6.3.tar.gz"
-  sha256 "db0ddcca59829d519671f047791b1944dbf35a27b81a9f3415c14b0682d88281"
+  url "https://github.com/gcanosa/iSekur/archive/refs/tags/v0.6.4.tar.gz"
+  sha256 "6a70da368de136bfac2861c2b5145027786f47d2c0413e418eb6aa5c516ca632"
   license "GPL-3.0-or-later"
 
   depends_on "pkgconf" => :build
